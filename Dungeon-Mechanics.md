@@ -22,7 +22,7 @@ The traps are wired into [Dungeon Alternators](#dungeon-alternators) and various
 
 ### Spike Traps as a Pre-Ritual Mob Farm
 
-When a powered Spike Trap slays a creature, the vitality spilled by its blades does not have to go to waste. If an **[Ara Vitae](Ara-Vitae-and-Runes)** stands within **16 blocks** of the trap, the kill feeds the altar directly, behaving like a miniature **Well of Suffering** at roughly **65%** of the ritual's yield per kill. The trap remembers the nearest altar after its first successful kill and only re-scans when that altar is broken or relocated, so the search cost is negligible.
+When a powered Spike Trap slays a creature, the vitality spilled by its blades does not have to go to waste. If an **[Ara Vitae](Ara-Vitae-and-Runes)** stands within **16 blocks** of the trap, the kill feeds the altar directly, behaving like a miniature **Well of Suffering** at roughly **one third** of the ritual's yield per kill. The trap remembers the nearest altar after its first successful kill and only re-scans when that altar is broken or relocated, so the search cost is negligible.
 
 - **Players are excluded** from the harvest. Spikes still wound you, but a player death never feeds the altar, and spike kills are never attributed to a player - no experience, no player-conditional drops.
 - This gives early-tier vitaemancers a viable EV source long before the Well of Suffering ritual becomes available. Pair a spike trap with a mob spawner, a dispenser pulse circuit, or a redstone-clocked Dungeon Alternator and you have a passive blood farm.
